@@ -78,7 +78,7 @@
 </p>
 
 <!-- KIRAT_DAILY_FACT_START -->
-<p align="center"><b>Today's Fact:</b> Fact: The Netflix Prize competition (2006-2009) advanced recommender systems.</p>
+<p align="center"><b>Today's Fact:</b> Fact: Data Science job market grew 650% since 2012.</p>
 <!-- KIRAT_DAILY_FACT_END -->
 ---
 
