@@ -78,7 +78,7 @@
 </p>
 
 <!-- KIRAT_DAILY_FACT_START -->
-<p align="center"><b>Today's Fact:</b> Fact: Bootstrap resampling method from Efron in 1979.</p>
+<p align="center"><b>Today's Fact:</b> Fact: NLP's 'Bag of Words' model ignores grammar for speed.</p>
 <!-- KIRAT_DAILY_FACT_END -->
 ---
 
