@@ -78,7 +78,7 @@
 </p>
 
 <!-- KIRAT_DAILY_FACT_START -->
-<p align="center"><b>Today's Fact:</b> Fact: ML explainability (XAI) gained traction post-2018 GDPR.</p>
+<p align="center"><b>Today's Fact:</b> Fact: Principal Component Analysis (PCA) from Pearson in 1901.</p>
 <!-- KIRAT_DAILY_FACT_END -->
 ---
 
